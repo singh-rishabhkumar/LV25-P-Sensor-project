@@ -1,0 +1,45 @@
+Removed Pin From Net: NetName=Net  _5 Pin=  -5
+Removed Pin From Net: NetName=ESP32_ADC Pin=  1-1
+Removed Pin From Net: NetName=AGND Pin=  1-2
+Add Component: Footprint Not Found 2 pin_2.54mm
+Add Component: Footprint Not Found 2 pin_2.54mm
+Add Component: Footprint Not Found SOD-523_0P9X1P3_ONS
+Add Component: Footprint Not Found ERA6AEB101V
+Add Pin To Net: Unknown Pin: Pin 3-1
+Add Pin To Net: Unknown Pin: Pin 4-1
+Add Pin To Net: Unknown Pin: Pin 4-2
+Add Pin To Net: Unknown Pin: Pin U2-1
+Add Pin To Net: Unknown Pin: Pin U2-2
+Add Pin To Net: Unknown Pin: Pin X2-1
+Add Pin To Net: Unknown Pin: Pin X2-2
+Change Net Name : Old Net Name=Net  _5 New Net Name=Net3_1
+Added Pin To Net: NetName=Net3_2 Pin=F2-1
+Added Net: Name=Net3_2
+Add Class Member: Failed to add class member : Component 3 68001-206HLF
+Add Class Member: Failed to add class member : Component 4 68001-206HLF
+Added Member To Class: ClassName=500V to LV25-p Member=Component B1 ERZ-E14A112
+Added Member To Class: ClassName=500V to LV25-p Member=Component B2 NMA2415SC
+Added Member To Class: ClassName=500V to LV25-p Member=Component C1 06035D105KAT2A
+Added Member To Class: ClassName=500V to LV25-p Member=Component C2 06033D106MAT2A
+Added Member To Class: ClassName=500V to LV25-p Member=Component C3 06035D105KAT2A
+Added Member To Class: ClassName=500V to LV25-p Member=Component C4 06033D106MAT2A
+Added Member To Class: ClassName=500V to LV25-p Member=Component C5 06033D106MAT2A
+Added Member To Class: ClassName=500V to LV25-p Member=Component C6 06035D105KAT2A
+Added Member To Class: ClassName=500V to LV25-p Member=Component C7 CL05B104KP5NNNC
+Added Member To Class: ClassName=500V to LV25-p Member=Component CR1 1N5819 R0
+Added Member To Class: ClassName=500V to LV25-p Member=Component F1 0154.315DR
+Added Member To Class: ClassName=500V to LV25-p Member=Component F2 0ZCG0030FF2C
+Added Member To Class: ClassName=500V to LV25-p Member=Component R1 20J5K0E
+Added Member To Class: ClassName=500V to LV25-p Member=Component R2 20J5K0E
+Added Member To Class: ClassName=500V to LV25-p Member=Component R3 20J5K0E
+Added Member To Class: ClassName=500V to LV25-p Member=Component R4 20J5K0E
+Added Member To Class: ClassName=500V to LV25-p Member=Component R5 20J5K0E
+Added Member To Class: ClassName=500V to LV25-p Member=Component R6 20J5K0E
+Added Member To Class: ClassName=500V to LV25-p Member=Component R7 20J5K0E
+Added Member To Class: ClassName=500V to LV25-p Member=Component R8 20J5K0E
+Added Member To Class: ClassName=500V to LV25-p Member=Component R9 20J5K0E
+Added Member To Class: ClassName=500V to LV25-p Member=Component U1 LV 25-P
+Add Class Member: Failed to add class member : Component U2 MM5Z3V3T1G
+Added Member To Class: ClassName=500V to LV25-p Member=Component X1 RC0603FR-074K7L
+Add Class Member: Failed to add class member : Component X2 ERA-6AEB101V
+Added Member To Class: ClassName=500V to LV25-p Member=Component X3 TNPU06031K00AWEN00

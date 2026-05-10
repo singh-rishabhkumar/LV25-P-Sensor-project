@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [LV25-P Project.PrjPcb]
+   Generated File[PCB_LVP25-Plated.TXT]
+   Generated File[PCB_LVP25.LDP]
+   Generated File[PCB_LVP25.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 10:21:13 On 07-05-2026

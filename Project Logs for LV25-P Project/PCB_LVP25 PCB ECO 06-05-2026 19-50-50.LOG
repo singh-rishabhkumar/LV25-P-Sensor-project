@@ -1,0 +1,14 @@
+Add Component: Footprint Not Found SOD-523_0P9X1P3_ONS
+Added Component: Designator=X2(ERA6AEB101V)
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Geometry.Height"; Value = "0.6mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Panasonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "ERA-6AEB101V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "667-ERA-6AEB101V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-6AEB101V?qs=1VWA5LkbEao8sH84VneDFA%3D%3D"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin U2-1
+Add Pin To Net: Unknown Pin: Pin U2-2
+Added Pin To Net: NetName=AGND Pin=X2-1
+Added Pin To Net: NetName=ADC_SENSE Pin=X2-2
+Add Class Member: Failed to add class member : Component U2 MM5Z3V3T1G
+Added Member To Class: ClassName=500V to LV25-p Member=Component X2 ERA-6AEB101V

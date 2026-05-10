@@ -1,0 +1,28 @@
+Added Component: Designator=3(2 pin_2.54mm)
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/68000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Geometry.Height"; Value = "8.58mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Amphenol"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "68001-206HLF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "649-68001-206HLF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Amphenol-FCI/68001-206HLF?qs=zh4O8xspOuwCLzyjXImWOg%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=4(2 pin_2.54mm)
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/68000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Geometry.Height"; Value = "8.58mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Amphenol"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "68001-206HLF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "649-68001-206HLF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Amphenol-FCI/68001-206HLF?qs=zh4O8xspOuwCLzyjXImWOg%3D%3D"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found SOD-523_0P9X1P3_ONS
+Add Component: Footprint Not Found ERA6AEB101V
+Added Pin To Net: NetName=Net3_1 Pin=3-1
+Added Pin To Net: NetName=Net3_2 Pin=3-2
+Added Pin To Net: NetName=ESP32_ADC Pin=4-1
+Added Pin To Net: NetName=AGND Pin=4-2
+Add Pin To Net: Unknown Pin: Pin U2-1
+Add Pin To Net: Unknown Pin: Pin U2-2
+Add Pin To Net: Unknown Pin: Pin X2-1
+Add Pin To Net: Unknown Pin: Pin X2-2
+Added Member To Class: ClassName=500V to LV25-p Member=Component 3 68001-206HLF
+Added Member To Class: ClassName=500V to LV25-p Member=Component 4 68001-206HLF
+Add Class Member: Failed to add class member : Component U2 MM5Z3V3T1G
+Add Class Member: Failed to add class member : Component X2 ERA-6AEB101V

@@ -1,0 +1,17 @@
+Change Footprint: Footprint Not Found 68001206HLF - duplicate
+Change Component Comment : Designator=2 Old Comment= New Comment=2 pin_0.8 dis
+Add Component: Footprint Not Found SOD-523_0P9X1P3_ONS
+Add Component: Footprint Not Found ERA6AEB101V
+Add Pin To Net: Unknown Pin: Pin U2-1
+Add Pin To Net: Unknown Pin: Pin U2-2
+Add Pin To Net: Unknown Pin: Pin X2-1
+Add Pin To Net: Unknown Pin: Pin X2-2
+Added Pin To Net: NetName=Net2_1 Pin=2-1
+Added Pin To Net: NetName=Net2_1 Pin=B1-2
+Added Pin To Net: NetName=Net2_1 Pin=U1-2
+Added Net: Name=Net2_1
+Added Pin To Net: NetName=Net2_5 Pin=2-5
+Added Pin To Net: NetName=Net2_5 Pin=F1-1
+Added Net: Name=Net2_5
+Add Class Member: Failed to add class member : Component U2 MM5Z3V3T1G
+Add Class Member: Failed to add class member : Component X2 ERA-6AEB101V
